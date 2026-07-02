@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>КРЕПЁЖ — метизы и крепёжные изделия оптом и в розницу</title>
+<meta name="description" content="Болты, гайки, саморезы, дюбели и анкеры по ГОСТ, DIN и ISO. Собственный склад, быстрая отгрузка, подбор крепежа под задачу.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#14161a;
+    --bg-soft:#191c22;
+    --surface:#1f232a;
+    --surface-hi:#252a32;
+    --line:#333944;
+    --line-soft:#282d35;
+    --steel:#9099a4;
+    --text:#edeff2;
+    --yellow:#f2b705;
+    --yellow-dim:#8a6a1c;
+    --rust:#c1651f;
+    --radius:2px;
+    --maxw:1180px;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(242,183,5,0.06), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 100% 10%, rgba(193,101,31,0.07), transparent 55%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0px, rgba(255,255,255,0.018) 1px, transparent 1px, transparent 64px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,0.018) 0px, rgba(255,255,255,0.018) 1px, transparent 1px, transparent 64px),
+      var(--bg);
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3{
+    font-family:'Oswald', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+    font-weight:600;
+    line-height:1.08;
+  }
+
+  .mono{
+    font-family:'Roboto Mono', monospace;
+  }
+
+  a{color:inherit;}
+
+  img,svg{display:block; max-width:100%;}
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  :focus-visible{
+    outline:2px solid var(--yellow);
+    outline-offset:3px;
+  }
+
+  /* ---------- HEADER ---------- */
+
+  header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(20,22,26,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+
+  .header-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 32px;
+    max-width:var(--maxw);
+    margin:0 auto;
+  }
+
+  .logo{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    font-family:'Oswald', sans-serif;
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    white-space:nowrap;
+  }
+  .logo span{
+    color:var(--yellow);
+  }
+  .logo small{
+    font-family:'Roboto Mono', monospace;
+    font-size:10px;
+    color:var(--steel);
+    letter-spacing:0.12em;
+    font-weight:400;
+  }
+
+  nav{
+    display:flex;
+    gap:34px;
+  }
+  nav a{
+    font-size:14px;
+    color:var(--steel);
+    text-decoration:none;
+    transition:color .2s ease;
+  }
+  nav a:hover{color:var(--text);}
+
+  .header-cta{
+    display:inline-block;
+    padding:10px 20px;
+    font-family:'Roboto Mono', monospace;
+    font-size:13px;
+    color:var(--bg);
+    background:var(--yellow);
+    border-radius:var(--radius);
+    text-decoration:none;
+    font-weight:500;
+    white-space:nowrap;
+    transition:background .2s ease, transform .15s ease;
+  }
+  .header-cta:hover{background:#ffcb1f; transform:translateY(-1px);}
+
+  @media (max-width:860px){
+    nav{display:none;}
+  }
+
+  /* ---------- HERO ---------- */
+
+  .hero{
+    padding:88px 0 96px;
+    position:relative;
+    overflow:hidden;
+  }
+
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:56px;
+    align-items:center;
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Roboto Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.16em;
+    color:var(--yellow);
+    border:1px solid var(--yellow-dim);
+    padding:6px 14px;
+    border-radius:100px;
+    margin-bottom:26px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:6px;
+    height:6px;
+    background:var(--yellow);
+    border-radius:50%;
+    flex:none;
+  }
+
+  .hero h1{
+    font-size:clamp(36px, 5.2vw, 60px);
+    margin-bottom:22px;
+    max-width:14ch;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--yellow);
+  }
+
+  .hero p.lead{
+    font-size:17px;
+    color:var(--steel);
+    max-width:46ch;
+    margin-bottom:34px;
+  }
+
+  .hero-actions{
+    display:flex;
+    align-items:center;
+    gap:22px;
+    flex-wrap:wrap;
+  }
+
+  .btn-primary{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 30px;
+    background:var(--yellow);
+    color:#191305;
+    font-family:'Oswald', sans-serif;
+    font-weight:600;
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    font-size:15px;
+    text-decoration:none;
+    border-radius:var(--radius);
+    border:1px solid var(--yellow);
+    box-shadow:0 0 0 0 rgba(242,183,5,0.4);
+    transition:transform .18s ease, box-shadow .3s ease, background .2s ease;
+  }
+  .btn-primary:hover{
+    transform:translateY(-2px);
+    background:#ffcb1f;
+    box-shadow:0 8px 24px -6px rgba(242,183,5,0.45);
+  }
+  .btn-primary svg{width:16px; height:16px;}
+
+  .hero-note{
+    font-family:'Roboto Mono', monospace;
+    font-size:12.5px;
+    color:var(--steel);
+  }
+
+  /* --- technical drawing bolt illustration --- */
+
+  .bolt-figure{
+    position:relative;
+    width:100%;
+    max-width:420px;
+    margin:0 auto;
+  }
+  .bolt-figure svg{width:100%; height:auto;}
+
+  .bolt-spin{
+    transform-origin:210px 230px;
+    animation:spin 26s linear infinite;
+  }
+  @keyframes spin{
+    to{ transform:rotate(360deg); }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .bolt-spin{animation:none;}
+  }
+
+  /* ---------- SECTION LABELS ---------- */
+
+  .section-head{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:24px;
+    margin-bottom:48px;
+    flex-wrap:wrap;
+  }
+  .section-head .tag{
+    font-family:'Roboto Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.18em;
+    color:var(--rust);
+    display:block;
+    margin-bottom:14px;
+  }
+  .section-head h2{
+    font-size:clamp(26px,3.4vw,36px);
+    max-width:20ch;
+  }
+  .section-head p{
+    color:var(--steel);
+    max-width:40ch;
+    font-size:15px;
+    padding-bottom:4px;
+  }
+
+  /* thread-groove divider */
+  .thread-divider{
+    height:14px;
+    background-image:repeating-linear-gradient(-45deg, var(--line) 0 2px, transparent 2px 12px);
+    opacity:0.6;
+  }
+
+  /* ---------- ADVANTAGES ---------- */
+
+  .advantages{
+    padding:96px 0;
+    background:var(--bg-soft);
+    border-top:1px solid var(--line-soft);
+    border-bottom:1px solid var(--line-soft);
+  }
+
+  .cards{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:26px;
+  }
+
+  .card{
+    position:relative;
+    padding:34px 28px 30px;
+    background:var(--surface);
+    border:1px solid var(--line);
+  }
+  /* corner bracket marks, like technical-drawing crop marks */
+  .card::before,
+  .card::after,
+  .card b::before,
+  .card b::after{
+    content:"";
+    position:absolute;
+    width:14px;
+    height:14px;
+    border:2px solid var(--yellow-dim);
+    transition:border-color .25s ease;
+  }
+  .card::before{ top:-1px; left:-1px; border-right:none; border-bottom:none; }
+  .card::after{ top:-1px; right:-1px; border-left:none; border-bottom:none; }
+  .card b::before{ bottom:-1px; left:-1px; border-right:none; border-top:none; position:absolute;}
+  .card b::after{ bottom:-1px; right:-1px; border-left:none; border-top:none; position:absolute;}
+  .card:hover::before,
+  .card:hover::after,
+  .card:hover b::before,
+  .card:hover b::after{
+    border-color:var(--yellow);
+  }
+  .card:hover{
+    background:var(--surface-hi);
+  }
+
+  .card .icon{
+    width:44px;
+    height:44px;
+    margin-bottom:22px;
+    color:var(--yellow);
+  }
+
+  .card .spec{
+    display:inline-block;
+    font-family:'Roboto Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:0.06em;
+    color:var(--bg);
+    background:var(--steel);
+    padding:3px 9px;
+    border-radius:2px;
+    margin-bottom:16px;
+  }
+
+  .card h3{
+    font-size:19px;
+    margin-bottom:12px;
+    letter-spacing:0.01em;
+  }
+
+  .card p{
+    color:var(--steel);
+    font-size:14.5px;
+  }
+
+  /* ---------- RANGE STRIP ---------- */
+
+  .range{
+    padding:80px 0;
+  }
+  .range-inner{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:56px;
+    align-items:center;
+  }
+  .range h2{
+    font-size:clamp(24px,3vw,32px);
+    margin-bottom:18px;
+    max-width:16ch;
+  }
+  .range p{
+    color:var(--steel);
+    font-size:15px;
+    max-width:44ch;
+  }
+  .range-list{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .range-list div{
+    background:var(--bg-soft);
+    padding:18px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+  }
+  .range-list span:first-child{
+    font-size:14.5px;
+    color:var(--text);
+  }
+  .range-list span:last-child{
+    font-family:'Roboto Mono', monospace;
+    font-size:12px;
+    color:var(--rust);
+    white-space:nowrap;
+  }
+
+  /* ---------- CONTACT / FOOTER CTA ---------- */
+
+  .contact{
+    padding:100px 0;
+    background:var(--bg-soft);
+    border-top:1px solid var(--line-soft);
+    position:relative;
+  }
+  .contact-inner{
+    text-align:center;
+    max-width:640px;
+    margin:0 auto;
+  }
+  .contact .tag{
+    font-family:'Roboto Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.18em;
+    color:var(--rust);
+    display:block;
+    margin-bottom:16px;
+  }
+  .contact h2{
+    font-size:clamp(28px,4vw,40px);
+    margin-bottom:18px;
+  }
+  .contact p{
+    color:var(--steel);
+    font-size:16px;
+    margin-bottom:36px;
+  }
+  .contact-links{
+    display:flex;
+    justify-content:center;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-top:30px;
+    font-family:'Roboto Mono', monospace;
+    font-size:14px;
+    color:var(--steel);
+  }
+  .contact-links a{
+    text-decoration:none;
+    color:var(--text);
+    border-bottom:1px dotted var(--line);
+    padding-bottom:2px;
+    transition:color .2s ease, border-color .2s ease;
+  }
+  .contact-links a:hover{
+    color:var(--yellow);
+    border-color:var(--yellow);
+  }
+
+  footer{
+    padding:26px 0 40px;
+    text-align:center;
+    color:var(--steel);
+    font-size:12.5px;
+    font-family:'Roboto Mono', monospace;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+
+  @media (max-width:920px){
+    .hero-grid{grid-template-columns:1fr; text-align:left;}
+    .bolt-figure{max-width:280px; margin-top:20px;}
+    .cards{grid-template-columns:1fr;}
+    .range-inner{grid-template-columns:1fr;}
+  }
+
+  @media (max-width:600px){
+    .wrap{padding:0 20px;}
+    .header-row{padding:14px 20px;}
+    .logo{font-size:18px;}
+    .hero{padding:56px 0 64px;}
+    .hero-actions{flex-direction:column; align-items:flex-start; gap:16px;}
+    .advantages{padding:64px 0;}
+    .range{padding:56px 0;}
+    .contact{padding:70px 0;}
+    .range-list{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-row">
+    <div class="logo">КРЕПЁЖ<span>.</span>
+      <small>ОПТ&nbsp;·&nbsp;РОЗНИЦА</small>
+    </div>
+    <nav>
+      <a href="#advantages">Преимущества</a>
+      <a href="#range">Ассортимент</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#contact">Оставить заявку</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ГОСТ · DIN · ISO</span>
+        <h1>Крепёж, который <em>держит</em> слово</h1>
+        <p class="lead">Болты, гайки, саморезы, дюбели и анкеры со склада в Шымкенте. Каждая партия проходит контроль прочности — фитинги не подводят на объекте.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#contact">
+            Оставить заявку
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <span class="hero-note">Отгрузка day-in-day-out — сегодня заказ, завтра на объекте</span>
+        </div>
+      </div>
+
+      <div class="bolt-figure" aria-hidden="true">
+        <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+          <g class="bolt-spin">
+            <polygon points="210,120 275,157 275,231 210,268 145,231 145,157"
+              fill="none" stroke="#9099a4" stroke-width="2"/>
+            <circle cx="210" cy="194" r="46" fill="none" stroke="#f2b705" stroke-width="2"/>
+            <circle cx="210" cy="194" r="46" fill="none" stroke="#f2b705" stroke-width="1" stroke-dasharray="2 5" opacity="0.6" transform="rotate(8 210 194)"/>
+          </g>
+          <!-- dimension line -->
+          <line x1="145" y1="90" x2="275" y2="90" stroke="#3e434d" stroke-width="1"/>
+          <line x1="145" y1="82" x2="145" y2="98" stroke="#3e434d" stroke-width="1"/>
+          <line x1="275" y1="82" x2="275" y2="98" stroke="#3e434d" stroke-width="1"/>
+          <text x="210" y="76" text-anchor="middle" fill="#9099a4" font-family="Roboto Mono, monospace" font-size="13">M20 × 2.5</text>
+
+          <line x1="300" y1="157" x2="330" y2="157" stroke="#3e434d" stroke-width="1"/>
+          <line x1="300" y1="231" x2="330" y2="231" stroke="#3e434d" stroke-width="1"/>
+          <line x1="325" y1="157" x2="325" y2="231" stroke="#3e434d" stroke-width="1"/>
+          <text x="336" y="198" fill="#9099a4" font-family="Roboto Mono, monospace" font-size="12" transform="rotate(90 336 198)" text-anchor="middle">DIN 933</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="thread-divider"></div>
+
+  <!-- ADVANTAGES -->
+  <section class="advantages" id="advantages">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="tag">ПОЧЕМУ МЫ</span>
+          <h2>Три причины работать с нами</h2>
+        </div>
+        <p>От разового заказа для дачи до регулярных поставок на стройплощадку — подход не меняется.</p>
+      </div>
+
+      <div class="cards">
+
+        <div class="card">
+          <b></b>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7.5 4.33v9.34L12 21l-7.5-4.33V7.33L12 3z"/>
+            <circle cx="12" cy="12" r="3.2"/>
+          </svg>
+          <span class="spec">10.9 / 12.9</span>
+          <h3>Прочность по стандарту</h3>
+          <p>Каждая партия крепежа сопровождается сертификатом соответствия ГОСТ и DIN, а выборка проходит испытание на разрыв перед отгрузкой.</p>
+        </div>
+
+        <div class="card">
+          <b></b>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 7h11v9H3z"/>
+            <path d="M14 10h4l3 3v3h-7z"/>
+            <circle cx="7.5" cy="18" r="1.6"/>
+            <circle cx="17.5" cy="18" r="1.6"/>
+          </svg>
+          <span class="spec">24 Ч</span>
+          <h3>Склад и быстрая отгрузка</h3>
+          <p>Более 4000 позиций хранится на собственном складе. Заявку до 15:00 собираем и отгружаем в тот же день.</p>
+        </div>
+
+        <div class="card">
+          <b></b>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 1 5.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/>
+          </svg>
+          <span class="spec">1:1</span>
+          <h3>Подбор под задачу</h3>
+          <p>Инженер рассчитает нагрузку, материал и покрытие крепежа под конкретный узел — от каркаса до фасада.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RANGE -->
+  <section class="range" id="range">
+    <div class="wrap range-inner">
+      <div>
+        <span class="tag mono" style="color:var(--rust); letter-spacing:0.18em; font-size:12px; display:block; margin-bottom:16px;">АССОРТИМЕНТ</span>
+        <h2>Метизы для любой задачи</h2>
+        <p>Базовые группы держим в наличии постоянно, редкие типоразмеры — под заказ с производства за 3–5 дней.</p>
+      </div>
+      <div class="range-list">
+        <div><span>Болты и винты</span><span>M3–M48</span></div>
+        <div><span>Гайки и шайбы</span><span>DIN 934 / 125</span></div>
+        <div><span>Саморезы</span><span>3.5–8.0 мм</span></div>
+        <div><span>Дюбели и анкеры</span><span>6–20 мм</span></div>
+        <div><span>Резьбовые шпильки</span><span>до 1 м</span></div>
+        <div><span>Крепёж для профнастила</span><span>оцинк / RAL</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <span class="tag">СВЯЗЬ</span>
+      <h2>Нужен крепёж на объект?</h2>
+      <p>Пришлите спецификацию или расскажите про задачу — подберём позиции и посчитаем стоимость в течение дня.</p>
+      <a class="btn-primary" href="tel:+70000000000">
+        Оставить заявку
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <div class="contact-links">
+        <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+        <a href="mailto:[email protected]">[email protected]</a>
+        <span>г. Шымкент, склад №4</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© КРЕПЁЖ, 2026 — метизы и крепёжные изделия</div>
+</footer>
+
+</body>
+</html>
